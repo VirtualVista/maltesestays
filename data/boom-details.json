@@ -86,7 +86,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 60,
+"from": 55,
 "nrev": 15,
 "avg10": 9.38,
 "revs": [
@@ -1192,8 +1192,8 @@
 "co": "11:00",
 "minN": 3,
 "from": 60,
-"nrev": 40,
-"avg10": 9.56,
+"nrev": 41,
+"avg10": 9.52,
 "revs": [
 {
 "n": "Benya C.",
@@ -2054,7 +2054,7 @@
 "ci": "15:00",
 "co": "11:00",
 "minN": 3,
-"from": 31,
+"from": 40,
 "nrev": 30,
 "avg10": 9.57,
 "revs": [
@@ -2753,7 +2753,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 31,
+"from": 33,
 "nrev": 12,
 "avg10": 8.83,
 "revs": [
@@ -3486,9 +3486,6 @@
 "wine glasses",
 "Smart TV",
 "TV",
-"Hot Tub (Private)",
-"Hot Tub",
-"jacuzzi",
 "Conditioner",
 "Complimentary Soap/Shampoo/Conditioner",
 "Bed Linen & Towels",
@@ -3515,7 +3512,6 @@
 "separate entry",
 "Desk with lamp",
 "desk",
-"Jacuzzi Bath With Shower",
 "Conservatory With Dining Table And Chairs",
 "Hanger",
 "Smoke Detectors",
