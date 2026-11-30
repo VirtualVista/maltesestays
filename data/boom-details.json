@@ -86,7 +86,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 55,
+"from": 52,
 "nrev": 15,
 "avg10": 9.38,
 "revs": [
@@ -378,7 +378,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 45,
+"from": 80,
 "nrev": 48,
 "avg10": 9.77,
 "revs": [
@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 34,
+"from": 36,
 "nrev": 21,
 "avg10": 9.27,
 "revs": [
@@ -2753,7 +2753,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 33,
+"from": 34,
 "nrev": 12,
 "avg10": 8.83,
 "revs": [
@@ -3239,9 +3239,17 @@
 "co": "10:00",
 "minN": 4,
 "from": 44,
-"nrev": 19,
-"avg10": 9.84,
+"nrev": 20,
+"avg10": 9.85,
 "revs": [
+{
+"n": "Lori H.",
+"d": "2026-11-29",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Really thoughtful to provide paper towels, and dishwashing tablets and amenities to make 4 night stay comfortable. At the age of 64, we did not enjoy the skinny spiral staircase. If you’re small it’s probably easier to traverse. The futons were a bit uncomfortable for my 6’3” husband. Also, the…",
+"en": true
+},
 {
 "n": "Jiwon C.",
 "d": "2026-11-16",
@@ -3280,14 +3288,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "We had a wonderful stay. The apartment was clean and comfortable. The location and the view were great, with restaurants and supermarkets nearby. We would definitely stay here again!",
-"en": true
-},
-{
-"n": "John L.",
-"d": "2026-08-31",
-"s": "Airbnb",
-"r": 10.0,
-"t": "Great place and location, definitely recommend",
 "en": true
 }
 ]
@@ -3926,7 +3926,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 49,
+"from": 45,
 "nrev": 0,
 "avg10": null,
 "revs": []
@@ -4053,7 +4053,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 95,
+"from": 90,
 "nrev": 0,
 "avg10": null,
 "revs": []
@@ -4166,7 +4166,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 49,
+"from": 45,
 "nrev": 0,
 "avg10": null,
 "revs": []
