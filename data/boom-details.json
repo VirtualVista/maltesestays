@@ -233,7 +233,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 85,
+"from": 80,
 "nrev": 34,
 "avg10": 9.59,
 "revs": [
@@ -1554,7 +1554,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 28,
-"from": 30,
+"from": 28,
 "nrev": 20,
 "avg10": 9.65,
 "revs": [
@@ -1801,9 +1801,17 @@
 "co": "11:00",
 "minN": 2,
 "from": 36,
-"nrev": 40,
+"nrev": 41,
 "avg10": 9.76,
 "revs": [
+{
+"n": "Sol D.",
+"d": "2026-11-30",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Great location and space, would definitely recommend!!",
+"en": true
+},
 {
 "n": "Finlay M.",
 "d": "2026-10-11",
@@ -1842,14 +1850,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "A lovely place to stay in the heart of Senglea. Only a 10-15 minute drive from the airport and to the centre of Valletta! A beautiful standalone bathtub and a room with lots of natural lighting which was perfect for us. Very happy with our stay :)",
-"en": true
-},
-{
-"n": "Petra",
-"d": "2026-06-30",
-"s": "Airbnb",
-"r": 9.3,
-"t": "Neat and spacious accommodation. The host answered all questions quickly and efficiently and gave quality instructions for entering the accommodation.",
 "en": true
 }
 ]
@@ -2967,7 +2967,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 60,
+"from": 57,
 "nrev": 38,
 "avg10": 9.68,
 "revs": [
@@ -3096,7 +3096,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 85,
+"from": 80,
 "nrev": 34,
 "avg10": 9.44,
 "revs": [
