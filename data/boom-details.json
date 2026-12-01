@@ -86,7 +86,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 56,
 "nrev": 15,
 "avg10": 9.38,
 "revs": [
@@ -505,7 +505,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 85,
+"from": 90,
 "nrev": 38,
 "avg10": 9.95,
 "revs": [
@@ -765,7 +765,7 @@
 "ci": "15:00",
 "co": "11:00",
 "minN": 3,
-"from": 30,
+"from": 25,
 "nrev": 38,
 "avg10": 9.63,
 "revs": [
@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 36,
+"from": 34,
 "nrev": 21,
 "avg10": 9.27,
 "revs": [
@@ -1683,9 +1683,17 @@
 "co": "10:00",
 "minN": 3,
 "from": 85,
-"nrev": 33,
+"nrev": 34,
 "avg10": 9.74,
 "revs": [
+{
+"n": "Alex B.",
+"d": "2026-12-01",
+"s": "Airbnb",
+"r": 10.0,
+"t": "We really enjoyed our stay at Jaime’s place. It was clean and spacious and was in the perfect location to explore Malta. The rooftop was a lovely touch too! Jaime was accommodating and responsive to messages! Would highly recommend staying here :)",
+"en": true
+},
 {
 "n": "William H.",
 "d": "2026-11-07",
@@ -1724,14 +1732,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Great location, great place, phenomenal rooftop. The stairs may be a bit difficult for older guests but were fine for our group in.l their 20s/30s.",
-"en": true
-},
-{
-"n": "Pepijn W.",
-"d": "2026-07-29",
-"s": "Airbnb",
-"r": 9.3,
-"t": "Het was een erg fijn verblijf, we hebben erg genoten. Rabat is een heel leuk plaatsje met een fijne sfeer. Ook was het zwembad samen met een mooi uitzicht een heel groot pluspunt. De communicatie met de host was heel goed, er werd altijd wel direct gereageerd en er werd hulp geboden waar nodig. In…",
 "en": true
 }
 ]
@@ -2641,8 +2641,8 @@
 "co": "11:00",
 "minN": 3,
 "from": 60,
-"nrev": 35,
-"avg10": 9.61,
+"nrev": 36,
+"avg10": 9.62,
 "revs": [
 {
 "n": "Ivan R.",
@@ -2753,7 +2753,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 34,
+"from": 35,
 "nrev": 12,
 "avg10": 8.83,
 "revs": [
@@ -2845,7 +2845,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 40,
+"from": 32,
 "nrev": 29,
 "avg10": 9.18,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 44,
+"from": 51,
 "nrev": 20,
 "avg10": 9.85,
 "revs": [
@@ -3384,7 +3384,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 58,
+"from": 65,
 "nrev": 10,
 "avg10": 9.67,
 "revs": [
@@ -3536,7 +3536,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 50,
 "nrev": 17,
 "avg10": 9.53,
 "revs": [
@@ -3706,7 +3706,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 40,
+"from": 48,
 "nrev": 7,
 "avg10": 9.71,
 "revs": [
