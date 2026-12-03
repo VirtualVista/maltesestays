@@ -86,7 +86,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 56,
+"from": 65,
 "nrev": 15,
 "avg10": 9.38,
 "revs": [
@@ -233,7 +233,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 80,
+"from": 75,
 "nrev": 34,
 "avg10": 9.59,
 "revs": [
@@ -626,9 +626,17 @@
 "co": "10:00",
 "minN": 3,
 "from": 115,
-"nrev": 39,
-"avg10": 9.85,
+"nrev": 40,
+"avg10": 9.86,
 "revs": [
+{
+"n": "Matt L.",
+"d": "2026-12-02",
+"s": "Airbnb",
+"r": 10.0,
+"t": "We really enjoyed our stay here. All attractions of la Valletta, bus terminals, and ferry terminals were less than a 20 minute walk. The apartment was really spacious and worked well for our family. Crib provided on request. We would definitely stay here again!",
+"en": true
+},
 {
 "n": "Safia S.",
 "d": "2026-11-20",
@@ -667,14 +675,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Really great stay for 4 people in the middle of Valetta. Jaime was really responsive and helpful throughout the trip. The place was perfect for us, very spacious and clean. Would highly recommend anyone to stay here if they're looking to go to Valetta!",
-"en": true
-},
-{
-"n": "Ollie C.",
-"d": "2026-09-16",
-"s": "Airbnb",
-"r": 10.0,
-"t": "We had a great stay in Valletta. Check-in was clear and easy, and Jaime was fantastic - super responsive and helpful throughout our trip. The location was perfect, away from the noisy center of town so it was peaceful, but a quick walk into the main area and right near swimming spots and the boats…",
 "en": true
 }
 ]
@@ -1914,7 +1914,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 30,
+"from": 31,
 "nrev": 27,
 "avg10": 9.63,
 "revs": [
@@ -2397,7 +2397,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 28,
-"from": 28,
+"from": 30,
 "nrev": 33,
 "avg10": 9.55,
 "revs": [
@@ -2753,7 +2753,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 35,
+"from": 37,
 "nrev": 12,
 "avg10": 8.83,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 51,
+"from": 52,
 "nrev": 20,
 "avg10": 9.85,
 "revs": [
@@ -3706,7 +3706,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 48,
+"from": 54,
 "nrev": 7,
 "avg10": 9.71,
 "revs": [
@@ -3926,7 +3926,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 45,
+"from": 48,
 "nrev": 0,
 "avg10": null,
 "revs": []
@@ -4166,7 +4166,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 45,
+"from": 48,
 "nrev": 0,
 "avg10": null,
 "revs": []
