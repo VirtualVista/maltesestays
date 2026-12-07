@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 38,
+"from": 36,
 "nrev": 21,
 "avg10": 9.27,
 "revs": [
@@ -1555,9 +1555,17 @@
 "co": "11:00",
 "minN": 28,
 "from": 28,
-"nrev": 20,
-"avg10": 9.65,
+"nrev": 21,
+"avg10": 9.67,
 "revs": [
+{
+"n": "Hannah M.",
+"d": "2026-12-07",
+"s": "Airbnb",
+"r": 10.0,
+"t": "I had a lovely stay, the location is great and the building manager was very helpful on whatsap with any questions, always replying quickly. I had a problem with the door handle which was fixed the next day. The wifi did stop working one day which was frustrating but Jaimie will be getting that…",
+"en": true
+},
 {
 "n": "Renata G.",
 "d": "2026-11-10",
@@ -1596,14 +1604,6 @@
 "s": "Airbnb",
 "r": 9.3,
 "t": "good place, worth the price, but very occasionally you can hear people outside because sound insulation isnt great, but its very clean so it was good.",
-"en": true
-},
-{
-"n": "Isla W.",
-"d": "2026-04-12",
-"s": "Airbnb",
-"r": 9.7,
-"t": "Really enjoyed our stay! Super easy to get in and everything was as expected and very comfy and looooved the roof terrace! :)",
 "en": true
 }
 ]
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 53,
 "nrev": 20,
 "avg10": 9.85,
 "revs": [
@@ -3706,7 +3706,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 56,
+"from": 53,
 "nrev": 7,
 "avg10": 9.71,
 "revs": [
@@ -3804,9 +3804,17 @@
 "co": "10:00",
 "minN": 4,
 "from": 32,
-"nrev": 1,
+"nrev": 2,
 "avg10": 10.0,
 "revs": [
+{
+"n": "Jacob B.",
+"d": "2026-12-07",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Was a great stay. Good location and everything as described.",
+"en": true
+},
 {
 "n": "Caoilfhionn P.",
 "d": "2026-11-09",
