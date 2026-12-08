@@ -506,9 +506,17 @@
 "co": "10:00",
 "minN": 4,
 "from": 90,
-"nrev": 38,
+"nrev": 39,
 "avg10": 9.95,
 "revs": [
+{
+"n": "Kieran B.",
+"d": "2026-12-07",
+"s": "Airbnb",
+"r": 10.0,
+"t": "We had an amazing stay in this apartment, it was spacious, clean and well equipped. The balcony was particularly lovely for breakfast in the morning and relaxing in the afternoon. Jaime was a fantastic host - quick to respond and very helpful. Would definitely recommend a stay here.",
+"en": true
+},
 {
 "n": "Barbi C.",
 "d": "2026-10-31",
@@ -547,14 +555,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "It was an amazing place, amazing and helpful host",
-"en": true
-},
-{
-"n": "Anastasija V.",
-"d": "2026-07-13",
-"s": "Airbnb",
-"r": 10.0,
-"t": "The space is amazing! Feels right at home and is so well equipped. The four of us had a really great and a comfortable stay, since there are two bedrooms and two bathrooms. The location is great, there are so many bus stops around that take you everywhere. If we ever come back to Malta, this is…",
 "en": true
 }
 ]
@@ -625,7 +625,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 115,
+"from": 126,
 "nrev": 40,
 "avg10": 9.86,
 "revs": [
@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 36,
+"from": 34,
 "nrev": 21,
 "avg10": 9.27,
 "revs": [
@@ -1914,7 +1914,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 35,
+"from": 34,
 "nrev": 27,
 "avg10": 9.63,
 "revs": [
@@ -2509,7 +2509,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 36,
+"from": 34,
 "nrev": 26,
 "avg10": 9.71,
 "revs": [
@@ -2968,9 +2968,17 @@
 "co": "10:00",
 "minN": 4,
 "from": 57,
-"nrev": 38,
-"avg10": 9.68,
+"nrev": 39,
+"avg10": 9.69,
 "revs": [
+{
+"n": "Philip W.",
+"d": "2026-12-07",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Was a great stay. The Airbnb hab everything we needed. Was clean. Easy to arrive and depart. Would recommend. Very nice apartment.",
+"en": true
+},
 {
 "n": "Marina M.",
 "d": "2026-11-13",
@@ -3009,14 +3017,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Jaime has been a fantastic host, very responsive and super helpful. The place itself was fabulous and the city centre was a 10 minute walk away. Thank you Jaime for an unforgettable holiday :))",
-"en": true
-},
-{
-"n": "Sander",
-"d": "2026-07-29",
-"s": "Airbnb",
-"r": 10.0,
-"t": "The apartment was very nice, clean and exactly what we had imagined beforehand. Dealing with some difficulties, the host did not have control over, the host still was always very quick to respond and help think with us about solutions! We had a lovely stay and would recommend others to stay with…",
 "en": true
 }
 ]
@@ -3706,7 +3706,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 53,
+"from": 51,
 "nrev": 7,
 "avg10": 9.71,
 "revs": [
