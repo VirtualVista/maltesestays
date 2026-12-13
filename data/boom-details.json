@@ -901,9 +901,17 @@
 "co": "11:00",
 "minN": 5,
 "from": 34,
-"nrev": 21,
-"avg10": 9.27,
+"nrev": 22,
+"avg10": 9.3,
 "revs": [
+{
+"n": "Enrico C.",
+"d": "2026-12-13",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Overall my stay was very nice. The apartment is in a good position, well connected to Valletta, and the room is comfortable. The shared kitchen is well furnished. Sometime it was a bit noisy but it's mostly because they were doing some renovation works outside. Jaime responds quickly to any…",
+"en": true
+},
 {
 "n": "Cosmin V.",
 "d": "2026-11-18",
@@ -942,14 +950,6 @@
 "s": "Airbnb",
 "r": 9.0,
 "t": "The room with the Maltese balcony was spacious and clean. However, the location can be a bit noisy due to the neighborhood and what seemed to be a nearby construction site, though some people might not mind this. My recommendation: try to sleep early to avoid the morning noises 🙂.",
-"en": true
-},
-{
-"n": "Regan",
-"d": "2026-03-01",
-"s": "Airbnb",
-"r": 9.7,
-"t": "We really enjoyed our stay! The apartment is in a beautiful and quiet neighborhood, yet close to everything, with easy access to buses and the ferry. It was actually more spacious than the photos suggest, clean, and very comfortable. The bed was cozy, the TV worked well, and the cute decor made it…",
 "en": true
 }
 ]
@@ -1190,7 +1190,7 @@
 ],
 "ci": "15:00",
 "co": "11:00",
-"minN": 3,
+"minN": 4,
 "from": 60,
 "nrev": 42,
 "avg10": 9.53,
