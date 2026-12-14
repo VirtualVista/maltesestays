@@ -232,7 +232,7 @@
 ],
 "ci": "16:00",
 "co": "10:00",
-"minN": 3,
+"minN": 4,
 "from": 62,
 "nrev": 34,
 "avg10": 9.59,
@@ -1192,8 +1192,8 @@
 "co": "11:00",
 "minN": 4,
 "from": 60,
-"nrev": 42,
-"avg10": 9.53,
+"nrev": 43,
+"avg10": 9.54,
 "revs": [
 {
 "n": "Benya C.",
@@ -1320,7 +1320,7 @@
 ],
 "ci": "16:00",
 "co": "10:00",
-"minN": 5,
+"minN": 6,
 "from": 45,
 "nrev": 30,
 "avg10": 9.57,
@@ -1439,9 +1439,17 @@
 "co": "11:00",
 "minN": 3,
 "from": 50,
-"nrev": 40,
+"nrev": 41,
 "avg10": 9.78,
 "revs": [
+{
+"n": "Irina K.",
+"d": "2026-12-14",
+"s": "Airbnb",
+"r": 10.0,
+"t": "By far my favorite accomodation in Malta! There is no doubt that I will keep returning here. The apartments makes you feel elevated, has enough light, beautiful view and quiet at night. Jaime was incredibly sweet, responsive and helpful and I made sure I left the house as I found it: sparkling…",
+"en": true
+},
 {
 "n": "Khalilah H.",
 "d": "2026-11-25",
@@ -1480,14 +1488,6 @@
 "s": "Airbnb",
 "r": 9.3,
 "t": "The flat was nice and lovely and the area was peaceful. The only downside was, there was never any parking available and there was no microwave or any small pots to use on the hob. As I was travelling with an infant, this made our first day very difficult. But other than that, the place was clean…",
-"en": true
-},
-{
-"n": "Goran Ð.",
-"d": "2026-07-22",
-"s": "Airbnb",
-"r": 10.0,
-"t": "Apartment was wonderful, very clean. Jaime is a really professional guy!! Apartman us for every recommendation !",
 "en": true
 }
 ]
@@ -1554,7 +1554,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 28,
-"from": 28,
+"from": 25,
 "nrev": 21,
 "avg10": 9.67,
 "revs": [
@@ -1682,7 +1682,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 85,
+"from": 75,
 "nrev": 34,
 "avg10": 9.74,
 "revs": [
@@ -1800,7 +1800,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 36,
+"from": 29,
 "nrev": 41,
 "avg10": 9.76,
 "revs": [
@@ -2054,7 +2054,7 @@
 "ci": "15:00",
 "co": "11:00",
 "minN": 3,
-"from": 40,
+"from": 29,
 "nrev": 30,
 "avg10": 9.57,
 "revs": [
@@ -2174,7 +2174,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 36,
+"from": 30,
 "nrev": 33,
 "avg10": 9.57,
 "revs": [
@@ -2287,7 +2287,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 36,
+"from": 30,
 "nrev": 30,
 "avg10": 9.68,
 "revs": [
@@ -2509,7 +2509,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 34,
+"from": 29,
 "nrev": 26,
 "avg10": 9.71,
 "revs": [
@@ -2966,7 +2966,7 @@
 ],
 "ci": "16:00",
 "co": "10:00",
-"minN": 4,
+"minN": 5,
 "from": 57,
 "nrev": 39,
 "avg10": 9.69,
@@ -3095,7 +3095,7 @@
 ],
 "ci": "16:00",
 "co": "10:00",
-"minN": 4,
+"minN": 5,
 "from": 80,
 "nrev": 34,
 "avg10": 9.44,

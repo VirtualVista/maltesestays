@@ -30,16 +30,6 @@
   "airbnb_score": 4.93
  },
  {
-  "id": 22404,
-  "nickname": "Ta Xbiex",
-  "title": "Skyview Penthouse with Large Terrace",
-  "city_name": "Ta' Xbiex",
-  "beds": 2.0,
-  "baths": 2.0,
-  "accommodates": 4,
-  "airbnb_score": 4.93
- },
- {
   "id": 21752,
   "nickname": "Valletta 110",
   "title": "Chic, Stylish & Spacious flat in central Valletta",
@@ -256,16 +246,6 @@
   "city_name": "St. Paul's Bay",
   "beds": 2.0,
   "baths": 1.5,
-  "accommodates": 4,
-  "airbnb_score": null
- },
- {
-  "id": 25929,
-  "nickname": "Msida Daniel",
-  "title": "Bright 2BR with Balconies, 5 Min to Valletta",
-  "city_name": "L-Imsida",
-  "beds": 2.0,
-  "baths": 1.0,
   "accommodates": 4,
   "airbnb_score": null
  },
