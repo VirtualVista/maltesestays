@@ -272,8 +272,8 @@ def _pick(pref_id, idx_fallback):
 LOGO_SVG = '<svg class="mark" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="9" y="7" width="46" height="6" rx="2" fill="var(--navy)"/><rect x="12" y="13" width="40" height="33" rx="1.5" fill="var(--navy)"/><rect x="16.5" y="17" width="8" height="25" rx="1.5" fill="var(--bg)"/><rect x="28" y="17" width="8" height="25" rx="1.5" fill="var(--bg)"/><rect x="39.5" y="17" width="8" height="25" rx="1.5" fill="var(--bg)"/><rect x="16.5" y="29" width="31" height="2.5" fill="var(--navy)"/><rect x="9" y="46" width="46" height="5" rx="1.5" fill="var(--blue)"/><path d="M15 51h9l-3.5 8h-2z" fill="var(--navy)"/><path d="M40 51h9l-3.5 8h-2z" fill="var(--navy)"/></svg>'
 FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='9' y='7' width='46' height='6' rx='2' fill='%2332375D'/%3E%3Crect x='12' y='13' width='40' height='33' fill='%2332375D'/%3E%3Crect x='17' y='17' width='9' height='25' fill='%23F6F3EC'/%3E%3Crect x='38' y='17' width='9' height='25' fill='%23F6F3EC'/%3E%3Crect x='9' y='46' width='46' height='6' fill='%23275FB5'/%3E%3Cpath d='M15 52h9l-3.5 7h-2zM40 52h9l-3.5 7h-2z' fill='%2332375D'/%3E%3C/svg%3E"
 HERO_PIC = _pick(21762, 0)    # Rabat rooftop pool
-HERO_PIC2 = _pick(22404, 1)
-MOSAIC = [_pick(22404, 1), _pick(21750, 2), _pick(26837, 3)]   # Ta' Xbiex terrace
+HERO_PIC2 = _pick(21755, 1)
+MOSAIC = [_pick(21755, 1), _pick(21750, 2), _pick(26837, 3)]   # Msida penthouse pool (Ta' Xbiex penthouse left Boom 14 Dec 2026)
 
 # ---------- helpers ----------
 def esc(s): return html.escape(str(s), quote=True)
@@ -964,11 +964,15 @@ def contact():
     write("contact", page("contact", "Contact Maltese Stays | WhatsApp the local team in Malta", "Contact the Maltese Stays team in Malta on WhatsApp or email for bookings, group stays, long stays and airport transfers.", body, {"@context": "https://schema.org", "@graph": [crumb_ld, org_schema()]}, active="contact"))
 
 # Pages of stays we no longer manage: old URL -> best page to send visitors to (noindex stub + instant redirect)
-RETIRED = {"properties/sliema-seafront-2-bedroom-apartment": "areas/sliema"}
+RETIRED = {"properties/sliema-seafront-2-bedroom-apartment": "areas/sliema",
+           # left the Boom booking engine 14 Dec 2026; if a listing comes back, its live page wins (see retired())
+           "properties/ta-xbiex-penthouse-large-terrace": "areas/central-harbour",
+           "properties/msida-2-bedroom-apartment-balconies": "areas/central-harbour"}
 
 def retired():
+    live = {"properties/" + l["slug"] for l in LISTINGS}
     for old, new in RETIRED.items():
-        if PREVIEW: continue
+        if PREVIEW or old in live: continue
         target = canon(new)
         html_ = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>This stay is no longer available | {BRAND}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}"></head><body><p>This stay is no longer available. <a href="{target}">See other places to stay</a>.</p><script>location.replace({json.dumps(target)})</script></body></html>"""
         fp = os.path.join(OUT, old, "index.html")
