@@ -233,7 +233,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 62,
+"from": 75,
 "nrev": 34,
 "avg10": 9.59,
 "revs": [
@@ -377,7 +377,7 @@
 ],
 "ci": "16:00",
 "co": "10:00",
-"minN": 4,
+"minN": 5,
 "from": 65,
 "nrev": 49,
 "avg10": 9.78,
@@ -3096,7 +3096,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 72,
+"from": 71,
 "nrev": 34,
 "avg10": 9.44,
 "revs": [
@@ -3707,9 +3707,17 @@
 "co": "10:00",
 "minN": 5,
 "from": 40,
-"nrev": 7,
-"avg10": 9.71,
+"nrev": 8,
+"avg10": 9.75,
 "revs": [
+{
+"n": "Ilia T.",
+"d": "2026-12-16",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Great apartment with everything you need",
+"en": false
+},
 {
 "n": "Ben H.",
 "d": "2026-11-04",
