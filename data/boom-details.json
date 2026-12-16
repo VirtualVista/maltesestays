@@ -378,7 +378,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 80,
+"from": 65,
 "nrev": 49,
 "avg10": 9.78,
 "revs": [
@@ -1683,9 +1683,17 @@
 "co": "10:00",
 "minN": 3,
 "from": 75,
-"nrev": 34,
-"avg10": 9.74,
+"nrev": 35,
+"avg10": 9.75,
 "revs": [
+{
+"n": "Nathan D.",
+"d": "2026-12-15",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Perfect Stay! Everything from communication to arrival, and the location was fantastic, we will be back!",
+"en": true
+},
 {
 "n": "Alex B.",
 "d": "2026-12-01",
@@ -1724,14 +1732,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Everything was perfect for our stay. Jaime was a responsive and helpful host.",
-"en": true
-},
-{
-"n": "Kirollos",
-"d": "2026-08-22",
-"s": "Airbnb",
-"r": 10.0,
-"t": "Great location, great place, phenomenal rooftop. The stairs may be a bit difficult for older guests but were fine for our group in.l their 20s/30s.",
 "en": true
 }
 ]
@@ -2753,7 +2753,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 40,
+"from": 41,
 "nrev": 12,
 "avg10": 8.83,
 "revs": [
@@ -3096,7 +3096,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 80,
+"from": 72,
 "nrev": 34,
 "avg10": 9.44,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 53,
 "nrev": 20,
 "avg10": 9.85,
 "revs": [
@@ -3803,7 +3803,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 32,
+"from": 29,
 "nrev": 2,
 "avg10": 10.0,
 "revs": [
@@ -3934,7 +3934,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 45,
+"from": 52,
 "nrev": 0,
 "avg10": null,
 "revs": []
@@ -4061,7 +4061,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 90,
+"from": 99,
 "nrev": 0,
 "avg10": null,
 "revs": []
