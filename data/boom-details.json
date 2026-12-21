@@ -233,7 +233,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 75,
+"from": 77,
 "nrev": 34,
 "avg10": 9.59,
 "revs": [
@@ -901,8 +901,8 @@
 "co": "11:00",
 "minN": 5,
 "from": 39,
-"nrev": 22,
-"avg10": 9.3,
+"nrev": 23,
+"avg10": 9.33,
 "revs": [
 {
 "n": "Enrico C.",
@@ -1192,9 +1192,17 @@
 "co": "11:00",
 "minN": 4,
 "from": 60,
-"nrev": 43,
-"avg10": 9.54,
+"nrev": 44,
+"avg10": 9.55,
 "revs": [
+{
+"n": "Monika C.",
+"d": "2026-12-21",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Really enjoyed my stay here. Great location in Valletta, Spar shop just round the corner, lots of restaurants near by, lovely ice cream at the corner. Easy to walk everywhere, bus central station just 10-12 mins walk away with buses covering many other towns. Also ferry to Sliema within walking…",
+"en": true
+},
 {
 "n": "Benya C.",
 "d": "2026-11-05",
@@ -1233,14 +1241,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Really enjoyed our stay at Jaimes property. Apartment was clean and was also very well located with only a 5 minute walk to anywhere in the town surrounded by good restaurants.",
-"en": true
-},
-{
-"n": "Nick S.",
-"d": "2026-09-27",
-"s": "Airbnb",
-"r": 10.0,
-"t": "Great location, easy to get to local restaurants, supermarkets, buses, and ferries. The air conditioner helped a lot with the heat at night and the place was pristine when moving in. Jaime was very helpful and responsive whenever I had any questions. Would definitely stay there again!",
 "en": true
 }
 ]
@@ -1321,7 +1321,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 6,
-"from": 45,
+"from": 55,
 "nrev": 30,
 "avg10": 9.57,
 "revs": [
@@ -1554,7 +1554,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 28,
-"from": 25,
+"from": 32,
 "nrev": 21,
 "avg10": 9.67,
 "revs": [
@@ -2287,7 +2287,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 2,
-"from": 37,
+"from": 36,
 "nrev": 30,
 "avg10": 9.68,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 53,
+"from": 52,
 "nrev": 21,
 "avg10": 9.76,
 "revs": [
@@ -4182,7 +4182,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 49,
+"from": 52,
 "nrev": 0,
 "avg10": null,
 "revs": []
