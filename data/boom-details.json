@@ -1321,7 +1321,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 6,
-"from": 55,
+"from": 50,
 "nrev": 30,
 "avg10": 9.57,
 "revs": [
@@ -1553,8 +1553,8 @@
 ],
 "ci": "16:00",
 "co": "11:00",
-"minN": 28,
-"from": 32,
+"minN": 5,
+"from": 31,
 "nrev": 21,
 "avg10": 9.67,
 "revs": [
@@ -2396,8 +2396,8 @@
 ],
 "ci": "16:00",
 "co": "11:00",
-"minN": 28,
-"from": 32,
+"minN": 5,
+"from": 31,
 "nrev": 33,
 "avg10": 9.55,
 "revs": [
@@ -2967,7 +2967,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 57,
+"from": 48,
 "nrev": 39,
 "avg10": 9.69,
 "revs": [
@@ -3096,7 +3096,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 70,
+"from": 95,
 "nrev": 34,
 "avg10": 9.44,
 "revs": [
@@ -3706,7 +3706,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 65,
+"from": 50,
 "nrev": 8,
 "avg10": 9.75,
 "revs": [
@@ -3812,7 +3812,7 @@
 "co": "10:00",
 "minN": 5,
 "from": 29,
-"nrev": 2,
+"nrev": 3,
 "avg10": 10.0,
 "revs": [
 {
@@ -3830,6 +3830,14 @@
 "r": 10.0,
 "t": "Jaime is a wonderful host. From the moment I confirmed my booking, he was attentive and eager to ensure I had everything I needed for a comfortable stay. Jaime’s accommodation is a hidden gem on a quiet street, a perfect base to get anywhere on the island, a short walk to ferry services to Valetta…",
 "en": true
+},
+{
+"n": "Ziyue C.",
+"d": "2026-12-22",
+"s": "Airbnb",
+"r": 10.0,
+"t": "非常好的地理位置，在Sliema市区中心，可以感受当地居民的生活。 房东Jaime特别友好、负责，回复很快速，帮我们解决了遇到的所有问题。如果有朋友来Malta旅行，我将非常推荐这里的住宿！",
+"en": false
 }
 ]
 },
