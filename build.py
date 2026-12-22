@@ -967,7 +967,9 @@ def contact():
 RETIRED = {"properties/sliema-seafront-2-bedroom-apartment": "areas/sliema",
            # left the Boom booking engine 14 Dec 2026; if a listing comes back, its live page wins (see retired())
            "properties/ta-xbiex-penthouse-large-terrace": "areas/central-harbour",
-           "properties/msida-2-bedroom-apartment-balconies": "areas/central-harbour"}
+           "properties/msida-2-bedroom-apartment-balconies": "areas/central-harbour",
+           # Josephine Long Reach (21770) left the Boom booking engine 18 Dec 2026
+           "properties/st-julians-3-bedroom-house-terrace-bbq": "areas/st-julians"}
 
 def retired():
     live = {"properties/" + l["slug"] for l in LISTINGS}
