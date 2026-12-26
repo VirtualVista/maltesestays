@@ -901,9 +901,17 @@
 "co": "11:00",
 "minN": 5,
 "from": 40,
-"nrev": 23,
-"avg10": 9.33,
+"nrev": 24,
+"avg10": 9.36,
 "revs": [
+{
+"n": "Elena V.",
+"d": "2026-12-26",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Very responsive, friendly, proactive host - even during the Christmas break. Lovely area, Three cities is definitely one of the nicest and most authentic areas in Malta",
+"en": true
+},
 {
 "n": "Enrico C.",
 "d": "2026-12-13",
@@ -942,14 +950,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Very friendly and helpful host, it was clean and tidy. It is pretty quiet neighborhood.",
-"en": true
-},
-{
-"n": "Mohammad B.",
-"d": "2026-03-31",
-"s": "Airbnb",
-"r": 9.0,
-"t": "The room with the Maltese balcony was spacious and clean. However, the location can be a bit noisy due to the neighborhood and what seemed to be a nearby construction site, though some people might not mind this. My recommendation: try to sleep early to avoid the morning noises 🙂.",
 "en": true
 }
 ]
@@ -1554,7 +1554,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 31,
+"from": 30,
 "nrev": 21,
 "avg10": 9.67,
 "revs": [
@@ -1914,7 +1914,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 30,
+"from": 31,
 "nrev": 28,
 "avg10": 9.64,
 "revs": [
@@ -2397,7 +2397,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 31,
+"from": 30,
 "nrev": 33,
 "avg10": 9.55,
 "revs": [
@@ -2640,7 +2640,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 3,
-"from": 63,
+"from": 62,
 "nrev": 37,
 "avg10": 9.63,
 "revs": [
