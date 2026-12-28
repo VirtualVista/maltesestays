@@ -32,6 +32,11 @@ CURATED = load("listings.json")      # hand-written copy, keyed by Boom listing 
 AREAS = load("areas.json")
 GROUPS = load("groups.json")
 GUIDES = load("guides.json")
+# "{year}" in a guide seo_title = the travel year: next year from December, so titles never go stale
+_today = datetime.date.today()
+TRAVEL_YEAR = _today.year + (1 if _today.month == 12 else 0)
+for _g in GUIDES:
+    _g["seo_title"] = _g["seo_title"].replace("{year}", str(TRAVEL_YEAR))
 AREA_BY = {a["slug"]: a for a in AREAS}
 GROUP_BY = {g["slug"]: g for g in GROUPS}
 AREA_CENTROIDS = {"valletta": (35.899, 14.513), "sliema": (35.911, 14.502), "st-julians": (35.917, 14.489),
