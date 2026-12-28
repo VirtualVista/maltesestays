@@ -4200,8 +4200,17 @@
 "co": "10:00",
 "minN": 5,
 "from": 52,
-"nrev": 0,
-"avg10": null,
-"revs": []
+"nrev": 1,
+"avg10": 10.0,
+"revs": [
+{
+"n": "Kasia S.",
+"d": "2026-12-28",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Exceptional We absolutely loved staying at this place. Jamie was super helpful, The flat was not only comfortable and beautifully decorated but also had lots things we didn’t even think we need. Like mini toothbrushes with mini toothpaste. Dressing gowns and sleepers. I love the typical Maltese…",
+"en": true
+}
+]
 }
 }
