@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 40,
+"from": 41,
 "nrev": 24,
 "avg10": 9.36,
 "revs": [
@@ -1438,7 +1438,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 3,
-"from": 50,
+"from": 52,
 "nrev": 41,
 "avg10": 9.78,
 "revs": [
@@ -2640,7 +2640,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 3,
-"from": 61,
+"from": 60,
 "nrev": 37,
 "avg10": 9.63,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 53,
 "nrev": 21,
 "avg10": 9.76,
 "revs": [
@@ -3951,9 +3951,18 @@
 "co": "10:00",
 "minN": 5,
 "from": 52,
-"nrev": 0,
-"avg10": null,
-"revs": []
+"nrev": 1,
+"avg10": 10.0,
+"revs": [
+{
+"n": "Rogelio Z.",
+"d": "2026-12-28",
+"s": "Airbnb",
+"r": 10.0,
+"t": "El mejor alojamiento que tuvimos en este viaje a europa, en malta la pasamos de lo mejor gracias a todas las atenciones de Jaime, increíble el lugar, ampliamente recomendable!!!, seguro regresaríamos aquí, nos sentimos como en casa.",
+"en": false
+}
+]
 },
 "29977": {
 "amen": [
