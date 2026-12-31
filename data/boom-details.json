@@ -378,7 +378,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 58,
+"from": 57,
 "nrev": 49,
 "avg10": 9.78,
 "revs": [
@@ -626,9 +626,17 @@
 "co": "10:00",
 "minN": 3,
 "from": 150,
-"nrev": 41,
-"avg10": 9.86,
+"nrev": 42,
+"avg10": 9.87,
 "revs": [
+{
+"n": "James L.",
+"d": "2026-12-31",
+"s": "Airbnb",
+"r": 10.0,
+"t": "The apartment was just as in the photos. Such a gorgeous place to stay. Great location. Everything is walkable. Perfect for a Christmas trip with our 2 sons. The main bed was massive and so comfortable. A beautiful apartment in a beautiful city. We'll worth a visit.",
+"en": true
+},
 {
 "n": "Matt L.",
 "d": "2026-12-02",
@@ -667,14 +675,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "Jaime was helpful and quick to respond to our questions. The apartment is well situated, beautifully furnished and away from crowds which can be at times overbearing.",
-"en": true
-},
-{
-"n": "Josh K.",
-"d": "2026-10-02",
-"s": "Airbnb",
-"r": 10.0,
-"t": "Really great stay for 4 people in the middle of Valetta. Jaime was really responsive and helpful throughout the trip. The place was perfect for us, very spacious and clean. Would highly recommend anyone to stay here if they're looking to go to Valetta!",
 "en": true
 }
 ]
@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 41,
+"from": 40,
 "nrev": 24,
 "avg10": 9.36,
 "revs": [
@@ -1322,8 +1322,8 @@
 "co": "10:00",
 "minN": 6,
 "from": 50,
-"nrev": 30,
-"avg10": 9.57,
+"nrev": 31,
+"avg10": 9.58,
 "revs": [
 {
 "n": "Stephanie W.",
@@ -1438,7 +1438,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 3,
-"from": 51,
+"from": 52,
 "nrev": 41,
 "avg10": 9.78,
 "revs": [
@@ -1554,7 +1554,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 29,
+"from": 25,
 "nrev": 21,
 "avg10": 9.67,
 "revs": [
@@ -1682,7 +1682,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 64,
+"from": 63,
 "nrev": 35,
 "avg10": 9.75,
 "revs": [
@@ -1914,7 +1914,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 31,
+"from": 30,
 "nrev": 28,
 "avg10": 9.64,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 52,
+"from": 53,
 "nrev": 21,
 "avg10": 9.76,
 "revs": [
