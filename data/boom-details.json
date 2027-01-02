@@ -378,7 +378,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 5,
-"from": 58,
+"from": 59,
 "nrev": 49,
 "avg10": 9.78,
 "revs": [
@@ -900,7 +900,7 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 5,
-"from": 40,
+"from": 41,
 "nrev": 24,
 "avg10": 9.36,
 "revs": [
@@ -1438,10 +1438,18 @@
 "ci": "16:00",
 "co": "11:00",
 "minN": 3,
-"from": 53,
-"nrev": 41,
-"avg10": 9.78,
+"from": 52,
+"nrev": 42,
+"avg10": 9.79,
 "revs": [
+{
+"n": "Kimberly S.",
+"d": "2027-01-01",
+"s": "Airbnb",
+"r": 10.0,
+"t": "Such a cute and charming apartment! It is beautifully decorated, well-equipped with everything you could need for your stay, and has a lovely sun-facing balcony that was definitely a highlight for me. What particularly stood out was Jaime as a host. While there was an issue with a strong…",
+"en": true
+},
 {
 "n": "Irina K.",
 "d": "2026-12-14",
@@ -1480,14 +1488,6 @@
 "s": "Airbnb",
 "r": 10.0,
 "t": "I absolutely adored my stay here. The area is beautiful and quiet, with wonderful local stores just down the road. The apartment itself is also just as beautiful as the pictures and even more spacious than I expected. I loved my mornings on the balcony! The only hiccup during my stay was the main…",
-"en": true
-},
-{
-"n": "Rachel O.",
-"d": "2026-08-21",
-"s": "Airbnb",
-"r": 9.3,
-"t": "The flat was nice and lovely and the area was peaceful. The only downside was, there was never any parking available and there was no microwave or any small pots to use on the hob. As I was travelling with an infant, this made our first day very difficult. But other than that, the place was clean…",
 "en": true
 }
 ]
@@ -1682,7 +1682,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 3,
-"from": 62,
+"from": 63,
 "nrev": 35,
 "avg10": 9.75,
 "revs": [
@@ -3238,7 +3238,7 @@
 "ci": "16:00",
 "co": "10:00",
 "minN": 4,
-"from": 53,
+"from": 52,
 "nrev": 21,
 "avg10": 9.76,
 "revs": [
